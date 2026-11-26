@@ -1,17 +1,20 @@
-/* styles.css — MARCEL & CLEON Mental Health & Youth Stylesheet */
-
 :root {
+  --red-crimson-deep: #3d0400;
+  --red-crimson-dark: #5c0800;
+  --red-burgundy: #7a0b00;
+  --red-scarlet-dark: #9e1100;
+  --red-vibrant: #c91800;
   --bg-red-orange: #ff3300;
   --bg-red-orange-deep: #e62b00;
   --neon-lime: #44ff22;
   --pastel-lime: #b8f59d;
   --pastel-lime-light: #e5ffd9;
-  --surface-dark: #181412;
-  --surface-card: #241d19;
-  --surface-card-soft: #2e2520;
+  --red-border: rgba(255, 168, 153, 0.28);
+
   --text-white: #ffffff;
-  --text-muted: rgba(255, 255, 255, 0.88);
-  --text-soft-dark: #1b2418;
+  --text-muted: rgba(255, 255, 255, 0.9);
+  --text-red-soft: rgba(255, 232, 228, 0.86);
+  --text-soft-dark: #162912;
   --border-light: rgba(255, 255, 255, 0.28);
   --radius-lg: 24px;
   --radius-md: 16px;
@@ -26,15 +29,26 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 body {
   margin: 0;
   font-family: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  background-color: var(--bg-red-orange);
+  background-color: var(--red-crimson-deep);
   color: var(--text-white);
   line-height: 1.5;
   overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 img {
@@ -60,9 +74,9 @@ textarea {
   padding: 0 28px;
 }
 
-/* Hero & Our Work Section (Matching image_8960b3.png) */
+/* PAGE 1: HERO & OUR WORK */
 .hero-section {
-  background: radial-gradient(circle at 50% 18%, #ff3b08 0%, var(--bg-red-orange) 68%, var(--bg-red-orange-deep) 100%);
+  background: radial-gradient(circle at 50% 18%, #ff3b08 0%, var(--bg-red-orange) 62%, var(--red-vibrant) 100%);
   padding-top: 34px;
   padding-bottom: 48px;
 }
@@ -148,17 +162,17 @@ textarea {
   padding: 5px 6px 5px 18px;
   border-radius: var(--radius-pill);
   background: linear-gradient(90deg, #f3fff0 0%, #d5f9c9 55%, #a3ee88 100%);
-  box-shadow: 0 6px 18px rgba(72, 14, 0, 0.25);
+  box-shadow: 0 6px 18px rgba(61, 4, 0, 0.34);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: #e05a47;
+  color: #b81900;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .read-more-pill:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(72, 14, 0, 0.34);
+  box-shadow: 0 10px 24px rgba(61, 4, 0, 0.42);
 }
 
 .pill-circle-icon {
@@ -168,8 +182,8 @@ textarea {
   height: 24px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(224, 90, 71, 0.45);
-  color: #e05a47;
+  border: 1px solid rgba(184, 25, 0, 0.45);
+  color: #b81900;
   font-size: 15px;
   font-weight: 600;
   line-height: 1;
@@ -229,8 +243,8 @@ textarea {
   border-radius: 22px 22px 0 0;
   overflow: hidden;
   aspect-ratio: 16 / 9.2;
-  background-color: #2b1a14;
-  box-shadow: 0 12px 28px rgba(66, 12, 0, 0.28);
+  background-color: var(--red-crimson-dark);
+  box-shadow: 0 12px 28px rgba(61, 4, 0, 0.36);
 }
 
 .therapy-img-frame img {
@@ -243,22 +257,64 @@ textarea {
   padding-top: 10px;
   font-size: 12.5px;
   font-weight: 500;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.9);
 }
 
-/* Solutions Section */
-.solutions-section {
-  background-color: var(--surface-dark);
-  padding: 76px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+/* PAGE 2: DEEP RED PALETTE */
+.page-two-section {
+  background: linear-gradient(180deg, var(--red-crimson-dark) 0%, #480500 55%, var(--red-crimson-deep) 100%);
+  padding: 68px 0 84px;
+  border-top: 2px solid var(--red-border);
 }
 
-.section-header-row {
+.page-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--red-border);
+  flex-wrap: wrap;
+}
+
+.page-marker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pastel-lime);
+}
+
+.quick-jump {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quick-jump a {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--red-burgundy);
+  border: 1px solid var(--red-border);
+  color: var(--text-red-soft);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.quick-jump a:hover {
+  border-color: var(--neon-lime);
+  background-color: var(--red-scarlet-dark);
+  color: var(--text-white);
+}
+
+.what-we-offer-banner {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 28px;
-  margin-bottom: 36px;
+  margin-bottom: 34px;
 }
 
 .eyebrow-tag {
@@ -285,9 +341,9 @@ textarea {
 
 .section-subtitle {
   margin: 0;
-  max-width: 380px;
+  max-width: 390px;
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--text-red-soft);
 }
 
 .solutions-grid {
@@ -300,8 +356,8 @@ textarea {
   text-align: left;
   padding: 20px 18px;
   border-radius: var(--radius-md);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background-color: var(--surface-card);
+  border: 1px solid var(--red-border);
+  background-color: var(--red-burgundy);
   color: var(--text-white);
   cursor: pointer;
   transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
@@ -309,18 +365,19 @@ textarea {
 
 .solution-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(184, 245, 157, 0.65);
+  border-color: rgba(184, 245, 157, 0.72);
+  background-color: var(--red-scarlet-dark);
 }
 
 .solution-card.active {
   border-color: var(--neon-lime);
-  background-color: var(--surface-card-soft);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  background-color: var(--red-vibrant);
+  box-shadow: 0 10px 26px rgba(45, 2, 0, 0.55);
 }
 
 .highlight-process-card {
-  background: linear-gradient(160deg, #2d231d 0%, #1f2b1c 100%);
-  border-color: rgba(184, 245, 157, 0.45);
+  background: linear-gradient(155deg, var(--red-scarlet-dark) 0%, #591400 100%);
+  border-color: rgba(184, 245, 157, 0.5);
 }
 
 .solution-num {
@@ -342,15 +399,15 @@ textarea {
   margin: 0;
   font-size: 12.5px;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.76);
+  color: var(--text-red-soft);
 }
 
 .solution-detail-panel {
   margin-top: 22px;
   padding: 26px 28px;
   border-radius: var(--radius-lg);
-  background-color: var(--surface-card-soft);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--red-scarlet-dark);
+  border: 1px solid var(--red-border);
   display: grid;
   grid-template-columns: 1.25fr 1fr;
   gap: 28px;
@@ -375,23 +432,31 @@ textarea {
 .detail-left p {
   margin: 0;
   font-size: 14px;
-  color: rgba(255, 255, 255, 0.84);
+  color: var(--text-red-soft);
 }
 
 .detail-points {
   margin: 0;
   padding-left: 18px;
   font-size: 13.5px;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.94);
   display: grid;
   gap: 8px;
 }
 
-/* Service Tiers & Pricing Section */
-.tiers-section {
-  background-color: #13100e;
-  padding: 78px 0 84px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+.brown-divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--red-border);
+  margin: 56px 0 52px;
+}
+
+.section-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  margin-bottom: 34px;
 }
 
 .tiers-grid {
@@ -401,8 +466,8 @@ textarea {
 }
 
 .tier-card {
-  background-color: var(--surface-card);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--red-burgundy);
+  border: 1px solid var(--red-border);
   border-radius: var(--radius-lg);
   padding: 26px 24px;
   display: flex;
@@ -426,7 +491,7 @@ textarea {
 }
 
 .elite-tier-card .tier-label {
-  color: #275c18;
+  color: #245716;
 }
 
 .tier-card h3 {
@@ -439,7 +504,7 @@ textarea {
   margin: 0 0 16px;
   font-size: 14px;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.92);
+  color: rgba(255, 255, 255, 0.95);
 }
 
 .elite-tier-card .tier-desc {
@@ -450,13 +515,13 @@ textarea {
   margin: 0 0 22px;
   padding-left: 18px;
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--text-red-soft);
   display: grid;
   gap: 8px;
 }
 
 .elite-tier-card .tier-features {
-  color: #21341b;
+  color: #1f3319;
 }
 
 .tier-link {
@@ -466,11 +531,11 @@ textarea {
 }
 
 .elite-tier-card .tier-link {
-  color: #1a4710;
+  color: #18420e;
 }
 
 .pricing-block {
-  margin-top: 52px;
+  margin-top: 48px;
 }
 
 .pricing-heading {
@@ -487,8 +552,8 @@ textarea {
 }
 
 .price-card {
-  background-color: var(--surface-card);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--red-scarlet-dark);
+  border: 1px solid var(--red-border);
   border-radius: var(--radius-lg);
   padding: 24px;
   display: flex;
@@ -536,11 +601,11 @@ textarea {
 .price-note {
   margin: 0;
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--text-red-soft);
 }
 
 .featured-price-card .price-note {
-  color: #23381d;
+  color: #21361b;
 }
 
 .price-action-btn {
@@ -550,8 +615,8 @@ textarea {
   width: 100%;
   padding: 12px 16px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: var(--red-vibrant);
   color: var(--text-white);
   font-size: 13.5px;
   font-weight: 700;
@@ -560,31 +625,36 @@ textarea {
 }
 
 .price-action-btn:hover {
-  background-color: rgba(255, 255, 255, 0.16);
+  background-color: var(--bg-red-orange);
   transform: translateY(-1px);
 }
 
 .price-action-btn.elite-btn {
-  background-color: #193b12;
+  background-color: #173610;
   color: #e5ffd9;
-  border-color: #193b12;
+  border-color: #173610;
 }
 
 .price-action-btn.elite-btn:hover {
-  background-color: #24521a;
+  background-color: #224c19;
 }
 
-/* Page 3 / Footer: Contact & Consultation Section */
+/* PAGE 3: CRIMSON TO RED-ORANGE CONSULTATION STAGE */
 .contact-hero-footer {
-  background: radial-gradient(circle at 50% 35%, #ff3b08 0%, var(--bg-red-orange) 72%, var(--bg-red-orange-deep) 100%);
-  padding: 76px 0 54px;
+  background: linear-gradient(180deg, var(--red-crimson-deep) 0%, var(--red-burgundy) 26%, var(--red-vibrant) 60%, var(--bg-red-orange) 100%);
+  padding: 64px 0 56px;
+  border-top: 2px solid var(--red-border);
+}
+
+.contact-badge-row {
+  margin-bottom: 24px;
 }
 
 .consult-stage {
   position: relative;
   max-width: 720px;
   margin: 0 auto;
-  padding: 24px 16px 12px;
+  padding: 20px 16px 12px;
   text-align: center;
 }
 
@@ -624,7 +694,7 @@ textarea {
   margin: 22px 0 0;
   font-size: 16px;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.92);
+  color: rgba(255, 255, 255, 0.94);
 }
 
 .contact-bar {
@@ -647,7 +717,7 @@ textarea {
   font-weight: 600;
   letter-spacing: 0.04em;
   cursor: pointer;
-  box-shadow: 0 6px 18px rgba(72, 14, 0, 0.25);
+  box-shadow: 0 6px 18px rgba(45, 2, 0, 0.45);
   transition: transform 0.2s ease;
 }
 
@@ -667,11 +737,12 @@ textarea {
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  background-color: rgba(61, 4, 0, 0.45);
   color: var(--text-white);
   font-size: 14px;
   font-weight: 700;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .social-circle:hover {
@@ -695,11 +766,11 @@ textarea {
   opacity: 1;
 }
 
-/* Modal */
+/* MODAL IN DEEP RED */
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(10, 8, 7, 0.72);
+  background: rgba(24, 2, 0, 0.82);
   display: none;
   align-items: center;
   justify-content: center;
@@ -715,12 +786,12 @@ textarea {
   position: relative;
   width: 100%;
   max-width: 460px;
-  background-color: #211a16;
-  border: 1px solid rgba(184, 245, 157, 0.35);
+  background-color: var(--red-burgundy);
+  border: 1px solid var(--red-border);
   border-radius: var(--radius-lg);
   padding: 28px;
   color: var(--text-white);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 24px 60px rgba(24, 2, 0, 0.72);
 }
 
 .modal-close {
@@ -729,7 +800,7 @@ textarea {
   right: 18px;
   border: 0;
   background: transparent;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.8);
   font-size: 24px;
   cursor: pointer;
 }
@@ -751,7 +822,7 @@ textarea {
 .modal-subtitle {
   margin: 0 0 18px;
   font-size: 13px;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--text-red-soft);
 }
 
 .form-field {
@@ -764,21 +835,21 @@ textarea {
 .form-field span {
   font-size: 12px;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .form-field input,
 .form-field textarea {
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background-color: #15100d;
+  border: 1px solid var(--red-border);
+  background-color: var(--red-crimson-deep);
   color: var(--text-white);
   padding: 10px 12px;
   font-size: 13.5px;
 }
 
 .form-field input[readonly] {
-  background-color: #2b231e;
+  background-color: var(--red-scarlet-dark);
   color: var(--pastel-lime);
   font-weight: 700;
 }
@@ -804,7 +875,7 @@ textarea {
 .modal-confirmation p {
   margin: 0 0 18px;
   font-size: 13.5px;
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--text-red-soft);
 }
 
 @media (max-width: 900px) {
@@ -821,6 +892,7 @@ textarea {
     grid-template-columns: 1fr;
   }
 
+  .what-we-offer-banner,
   .section-header-row {
     flex-direction: column;
     align-items: flex-start;

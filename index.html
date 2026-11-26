@@ -8,11 +8,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script rel="script" defer></script>
 </head>
 <body>
   <div class="page-wrapper">
-    <header class="hero-section" id="top">
+    <!-- page 1 (hero)-->
+    <header class="hero-section" id="page-1">
       <div class="container">
         <div class="top-brand" aria-label="Marcel and Cleon">
           <span>MARCEL</span>
@@ -32,7 +32,7 @@
                 <stop offset="100%" stop-color="#8be668" />
               </linearGradient>
               <filter id="softDrop" x="-25%" y="-25%" width="150%" height="150%">
-                <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#5a1200" flood-opacity="0.38" />
+                <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#3b0c00" flood-opacity="0.42" />
               </filter>
             </defs>
             <g filter="url(#softDrop)" transform="rotate(18 65 65)">
@@ -98,14 +98,14 @@
           <div class="therapy-gallery">
             <figure class="therapy-card">
               <div class="therapy-img-frame">
-                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1000&q=80" alt="Individual therapy session on a comfortable sofa" />
+                <img src="images/oneonone.jpg" alt="Individual therapy session on a comfortable sofa" />
               </div>
               <figcaption class="therapy-caption">1-on-1 Youth &amp; Young Adult Therapy</figcaption>
             </figure>
 
             <figure class="therapy-card">
               <div class="therapy-img-frame">
-                <img src="https://images.unsplash.com/photo-1516585427167-9f4f96274c87?auto=format&fit=crop&w=1000&q=80" alt="Relational and family counseling session" />
+                <img src="images/familytherapy.jpg" alt="Relational and family counseling session" />
               </div>
               <figcaption class="therapy-caption">Relational &amp; Family Concierge Sessions</figcaption>
             </figure>
@@ -115,17 +115,27 @@
     </header>
 
     <main>
-      <section class="solutions-section" id="solutions" aria-labelledby="solutionsHeading">
+      <!-- PAGE 2: WHAT WE OFFER, EXPLORE OUR SOLUTIONS, SERVICE TIERS & PRICING -->
+      <section class="page-two-section" id="page-2" aria-labelledby="pageTwoHeading">
         <div class="container">
-          <div class="section-header-row">
+          <div class="page-badge-row">
+            <span class="page-marker">PAGE 2 · OFFERINGS &amp; TIERS</span>
+            <nav class="quick-jump" aria-label="Page sections">
+              <a href="#page-1">Page 1</a>
+              <a href="#page-2">Page 2</a>
+              <a href="#page-3">Page 3</a>
+            </nav>
+          </div>
+
+          <div class="what-we-offer-banner">
             <div>
               <span class="eyebrow-tag">WHAT WE OFFER</span>
-              <h2 class="section-title" id="solutionsHeading">
+              <h2 class="section-title" id="pageTwoHeading">
                 Explore our <span class="lime-text">solutions</span>
               </h2>
             </div>
             <p class="section-subtitle">
-              Our offerings range from therapy to scheduled one on one sessions tailored for youth (ages 15–28) and families.
+              Our offerings range from therapy to scheduled one on one sessions tailored for youth (ages 15–28) and families seeking priority care.
             </p>
           </div>
 
@@ -155,7 +165,7 @@
             </button>
 
             <button class="solution-card highlight-process-card" type="button" data-solution="process" role="tab" aria-selected="false">
-              <span class="solution-num">05</span>
+              <span class="solution-num">05 · HIGHLIGHT</span>
               <h3>The therapy process</h3>
               <p>Structured intake, matched care, and measurable session momentum.</p>
             </button>
@@ -175,65 +185,63 @@
               <li>Clear progress milestones reviewed after every check-in</li>
             </ul>
           </div>
-        </div>
-      </section>
 
-      <section class="tiers-section" id="tiers" aria-labelledby="tiersHeading">
-        <div class="container">
-          <div class="section-header-row">
-            <div>
-              <span class="eyebrow-tag">PRIORITY ACCESS</span>
-              <h2 class="section-title" id="tiersHeading">
-                Our service <span class="lime-text">tiers</span>
-              </h2>
+          <hr class="brown-divider" />
+
+          <div class="tiers-block" id="tiers">
+            <div class="section-header-row">
+              <div>
+                <span class="eyebrow-tag">PRIORITY ACCESS</span>
+                <h2 class="section-title">Our service <span class="lime-text">tiers</span></h2>
+              </div>
+              <p class="section-subtitle">
+                Exclusive high-priority tiers ($1,000–$10,000) for immediate access, zero waitlists, and in-home care.
+              </p>
             </div>
-            <p class="section-subtitle">
-              Accessible youth care alongside high-priority tiers ($1,000–$10,000) for immediate access and concierge in-home care.
-            </p>
-          </div>
 
-          <div class="tiers-grid">
-            <article class="tier-card">
-              <div class="tier-top">
-                <span class="tier-label">TIER 01</span>
-                <h3>Deluxe</h3>
-              </div>
-              <p class="tier-desc">No lines, no waits; immediate priority.</p>
-              <ul class="tier-features">
-                <li>Priority queue placement for 1-on-1 sessions</li>
-                <li>Fast-track clinician matching for youth &amp; young adults</li>
-                <li>Direct scheduling support without waiting lists</li>
-              </ul>
-              <a href="#pricing" class="tier-link" data-select-tier="Deluxe ($1,000)">Select Deluxe &rarr;</a>
-            </article>
+            <div class="tiers-grid">
+              <article class="tier-card">
+                <div class="tier-top">
+                  <span class="tier-label">TIER 01 · DELUXE</span>
+                  <h3>Deluxe</h3>
+                </div>
+                <p class="tier-desc">No lines, no waits; immediate priority.</p>
+                <ul class="tier-features">
+                  <li>Immediate priority queue placement</li>
+                  <li>Fast-track clinician pairing for youth &amp; young adults</li>
+                  <li>Direct scheduling without waiting lists</li>
+                </ul>
+                <a href="#pricing" class="tier-link" data-select-tier="Deluxe ($1,000)">Select Deluxe &rarr;</a>
+              </article>
 
-            <article class="tier-card">
-              <div class="tier-top">
-                <span class="tier-label">TIER 02</span>
-                <h3>Professional</h3>
-              </div>
-              <p class="tier-desc">Booking sessions aren't a need anymore</p>
-              <ul class="tier-features">
-                <li>Seamless always-on access without manual booking friction</li>
-                <li>Dedicated specialist continuity across sessions</li>
-                <li>Structured care plans for ongoing growth</li>
-              </ul>
-              <a href="#pricing" class="tier-link" data-select-tier="Professional ($5,000)">Select Professional &rarr;</a>
-            </article>
+              <article class="tier-card">
+                <div class="tier-top">
+                  <span class="tier-label">TIER 02 · PROFESSIONAL</span>
+                  <h3>Professional</h3>
+                </div>
+                <p class="tier-desc">Booking sessions aren't a need anymore</p>
+                <ul class="tier-features">
+                  <li>Always-on access without manual session booking</li>
+                  <li>Dedicated specialist continuity across sessions</li>
+                  <li>Structured care plans for ongoing progress</li>
+                </ul>
+                <a href="#pricing" class="tier-link" data-select-tier="Professional ($5,000)">Select Professional &rarr;</a>
+              </article>
 
-            <article class="tier-card elite-tier-card">
-              <div class="tier-top">
-                <span class="tier-label elite-tag">FEATURED · TIER 03</span>
-                <h3>Elite</h3>
-              </div>
-              <p class="tier-desc">Have immediate time and home therapy.</p>
-              <ul class="tier-features">
-                <li>Immediate time allocation with senior clinical specialists</li>
-                <li>Concierge in-home therapy sessions for families &amp; guardians</li>
-                <li>White-glove coordination and rapid response care</li>
-              </ul>
-              <a href="#pricing" class="tier-link" data-select-tier="Elite ($10,000)">Select Elite &rarr;</a>
-            </article>
+              <article class="tier-card elite-tier-card">
+                <div class="tier-top">
+                  <span class="tier-label elite-tag">FEATURED · TIER 03 · ELITE</span>
+                  <h3>Elite</h3>
+                </div>
+                <p class="tier-desc">Have immediate time and home therapy.</p>
+                <ul class="tier-features">
+                  <li>Immediate time allocation with senior specialists</li>
+                  <li>Concierge in-home therapy for families &amp; guardians</li>
+                  <li>White-glove coordination and rapid response care</li>
+                </ul>
+                <a href="#pricing" class="tier-link" data-select-tier="Elite ($10,000)">Select Elite &rarr;</a>
+              </article>
+            </div>
           </div>
 
           <div class="pricing-block" id="pricing">
@@ -244,9 +252,9 @@
                   <span class="price-tier-name">Deluxe</span>
                   <span class="price-amount">$1,000</span>
                 </div>
-                <p class="price-note">Immediate priority access &amp; zero waitlists.</p>
+                <p class="price-note">No lines, no waits; immediate priority.</p>
                 <button type="button" class="price-action-btn" data-tier="Deluxe ($1,000)">
-                  <span>Choose Deluxe</span>
+                  <span>Select Tier</span>
                   <span class="arrow-icon" aria-hidden="true">&rarr;</span>
                 </button>
               </div>
@@ -256,9 +264,9 @@
                   <span class="price-tier-name">Professional</span>
                   <span class="price-amount">$5,000</span>
                 </div>
-                <p class="price-note">Frictionless ongoing care without session booking hurdles.</p>
+                <p class="price-note">Booking sessions aren't a need anymore</p>
                 <button type="button" class="price-action-btn" data-tier="Professional ($5,000)">
-                  <span>Choose Professional</span>
+                  <span>Select Tier</span>
                   <span class="arrow-icon" aria-hidden="true">&rarr;</span>
                 </button>
               </div>
@@ -267,7 +275,7 @@
                 <div class="price-card-header">
                   <div class="elite-title-group">
                     <svg class="floral-emblem" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-                      <circle cx="18" cy="18" r="5" fill="#1f4d18" />
+                      <circle cx="18" cy="18" r="5" fill="#1d3814" />
                       <ellipse cx="18" cy="7.5" rx="4.5" ry="6.5" fill="#7be05b" />
                       <ellipse cx="18" cy="28.5" rx="4.5" ry="6.5" fill="#7be05b" />
                       <ellipse cx="7.5" cy="18" rx="6.5" ry="4.5" fill="#7be05b" />
@@ -281,9 +289,9 @@
                   </div>
                   <span class="price-amount">$10,000</span>
                 </div>
-                <p class="price-note">Immediate time &amp; concierge home therapy.</p>
+                <p class="price-note">Have immediate time and home therapy.</p>
                 <button type="button" class="price-action-btn elite-btn" data-tier="Elite ($10,000)">
-                  <span>Choose Elite</span>
+                  <span>Select Tier</span>
                   <span class="arrow-icon" aria-hidden="true">&rarr;</span>
                 </button>
               </div>
@@ -293,8 +301,18 @@
       </section>
     </main>
 
-    <footer class="contact-hero-footer" id="contact">
+    <!-- PAGE 3: CONTACT & CONSULTATION PAGE -->
+    <footer class="contact-hero-footer" id="page-3">
       <div class="container contact-inner">
+        <div class="page-badge-row contact-badge-row">
+          <span class="page-marker">PAGE 3 · CONTACT &amp; CONSULTATION</span>
+          <nav class="quick-jump" aria-label="Back to top sections">
+            <a href="#page-1">Page 1</a>
+            <a href="#page-2">Page 2</a>
+            <a href="#page-3">Page 3</a>
+          </nav>
+        </div>
+
         <div class="consult-stage">
           <svg class="cursor-3d-pointer" viewBox="0 0 120 130" aria-hidden="true">
             <defs>
@@ -303,7 +321,7 @@
                 <stop offset="100%" stop-color="#8be668" />
               </linearGradient>
               <filter id="cursorShadow" x="-25%" y="-25%" width="150%" height="150%">
-                <feDropShadow dx="4" dy="8" stdDeviation="5" flood-color="#5a1200" flood-opacity="0.4" />
+                <feDropShadow dx="4" dy="8" stdDeviation="5" flood-color="#290b02" flood-opacity="0.48" />
               </filter>
             </defs>
             <g filter="url(#cursorShadow)">
@@ -361,6 +379,7 @@
     </footer>
   </div>
 
+  <!-- CONSULTATION MODAL -->
   <div class="modal-backdrop" id="inquiryModal" aria-hidden="true">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
@@ -393,5 +412,7 @@
       </div>
     </div>
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
